@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f1f5fb; color: #172548; }
+main { max-width: 900px; margin: 32px auto; padding: 24px; background: white; border-radius: 12px; }
+h1 { margin-top: 0; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #d5ddeb; padding: 12px; text-align: left; }
+th { background: #343594; color: white; }
+tbody tr:nth-child(even) { background: #f4f3ff; }
+.salary { text-align: right; white-space: nowrap; }
